@@ -1,0 +1,87 @@
+.construction__progress-list {
+  display: flex;
+  flex-direction: column;
+  border-left: 1px solid #053947;
+  margin-top: 0;
+  margin-bottom: 0;
+  padding: 40px 100px;
+  list-style: outside;
+  align-items: flex-start;
+}
+
+.task {
+  font-family: "Raleway";
+  font-weight: 400;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0%;
+  margin: 8px 0;
+}
+
+.go-back {
+  list-style: none;
+  align-self: center;
+}
+
+.month {
+  font-family: "Fira Sans Extra Condensed";
+  font-weight: 400;
+  font-style: normal;
+  font-size: 40px;
+  line-height: 44px;
+  letter-spacing: -2%;
+  text-transform: uppercase;
+  list-style: none;
+  margin: 20px 0;
+  align-self: center;
+}
+
+.change-month {
+  display: flex;
+  list-style: none;
+  font-family: "Raleway";
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 14px;
+  line-height: 16px;
+  letter-spacing: 0%;
+  text-align: right;
+  color: #b68e6c;
+  width: 100px;
+  height: auto;
+  margin-right: 10px;
+}
+
+.link-item {
+  position: relative;
+  width: 150px;
+}
+
+.link-list {
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+  padding: 0;
+  margin-top: 100px;
+}
+
+.link-list_wrapper {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 16px;
+  color: #b68e6c;
+  align-self: center;
+}
+
+.arrow-circle_left {
+  position: absolute;
+  display: flex;
+  right: 0;
+  top: 0;
+}
+
+.change-month_right {
+  position: absolute;
+  margin-left: 10px;
+}

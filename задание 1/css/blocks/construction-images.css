@@ -1,0 +1,28 @@
+.construction__images-list {
+  display: flex;
+  width: 840px;
+  height: 750px;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin: 0;
+  margin-left: 60px;
+  padding: 40px;
+}
+
+.bottom-left {
+  display: flex;
+  height: 160px;
+  margin-top: -191px;
+}
+
+.bottom-right {
+  display: flex;
+  height: 160px;
+  margin-left: auto;
+  margin-top: -191px;
+}
+
+.long-boi {
+  height: 390px;
+}
